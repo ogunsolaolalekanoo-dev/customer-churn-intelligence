@@ -187,4 +187,3 @@ Data Engineer | Analytics Engineer | Machine Learning
 
 ---
 
-## ⭐ If you found this useful, please give it a star!
