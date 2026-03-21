@@ -1,10 +1,10 @@
-# 📊 Customer Churn Intelligence Engine
+# Customer Churn Intelligence Engine
 
 An end-to-end machine learning system designed to predict customer churn, explain key drivers, and generate actionable business strategies.
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 This project builds a **production-style churn intelligence system** that goes beyond prediction by integrating:
 
@@ -17,7 +17,7 @@ This project builds a **production-style churn intelligence system** that goes b
 
 ---
 
-## 🔄 End-to-End Pipeline
+## End-to-End Pipeline
 
 ```
 Raw Data
@@ -43,7 +43,7 @@ Streamlit App
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 ### ROC Curve
 
@@ -55,7 +55,7 @@ Streamlit App
 
 ---
 
-## 🤖 Model Comparison
+## Model Comparison
 
 ![Model Comparison](outputs/figures/model_comparison_combined.png)
 
@@ -63,7 +63,7 @@ Streamlit App
 
 ---
 
-## 🎯 Threshold Optimization
+## Threshold Optimization
 
 * Evaluated thresholds: **0.35 vs 0.40**
 * Balanced recall vs precision for business needs
@@ -73,7 +73,7 @@ Streamlit App
 
 ---
 
-## 🧠 Model Explainability (SHAP)
+## Model Explainability (SHAP)
 
 ![SHAP Summary](outputs/figures/shap_summary.png)
 
@@ -81,19 +81,19 @@ Streamlit App
 
 ---
 
-## 🧩 Customer Segmentation
+## Customer Segmentation
 
 Segments created using **quantile-based thresholds**:
 
-* 💸 Bill-Shock Risk
-* 🆕 New & Under-Adopted
-* 🌟 High-Value
-* ⚠️ Service Issue
-* 🧱 Stable Core
+* Bill-Shock Risk
+* New & Under-Adopted
+* High-Value
+* Service Issue
+* Stable Core
 
 ---
 
-## 📊 Churn Drivers by Segment
+## Churn Drivers by Segment
 
 ![Churn Drivers](outputs/figures/churn_drivers_by_segment.png)
 
@@ -101,7 +101,7 @@ Segments created using **quantile-based thresholds**:
 
 ---
 
-## 📉 Add-On Adoption Insight
+## Add-On Adoption Insight
 
 ![Add-on Adoption](outputs/figures/churn_vs_addon_adoption.png)
 
@@ -109,7 +109,7 @@ Segments created using **quantile-based thresholds**:
 
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 | Segment         | Strategy                         |
 | --------------- | -------------------------------- |
@@ -121,7 +121,7 @@ Segments created using **quantile-based thresholds**:
 
 ---
 
-## 🌐 Streamlit Application
+## Streamlit Application
 
 Interactive app that:
 
@@ -138,7 +138,7 @@ streamlit run app/app.py
 
 ---
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 customer-churn-intelligence/
@@ -154,7 +154,7 @@ customer-churn-intelligence/
 
 ---
 
-## 🛠️ Installation
+## Installation
 
 ```
 pip install -r requirements.txt
@@ -162,7 +162,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📌 Key Skills Demonstrated
+## Key Skills Demonstrated
 
 * Machine Learning Engineering
 * Feature Engineering
@@ -174,7 +174,7 @@ pip install -r requirements.txt
 
 ---
 
-## 💬 Summary
+## Summary
 
 This project transforms raw data into a **decision intelligence system** that predicts churn, explains why it happens, and recommends actions.
 
