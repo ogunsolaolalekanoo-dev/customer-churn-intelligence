@@ -1,0 +1,8 @@
+,p25,p50,p75,p90
+tenure_mo,9.0,29.0,55.0,69.0
+monthly_fee,35.75,70.3,89.9,103.025
+avg_billed_per_month,36.946522556390974,70.4895933014354,90.32162796442688,103.1269764957265
+extra_data_fees_total,0.0,0.0,0.0,10.0
+refunds_total,0.0,0.0,0.0,0.0
+services_addon_count,1.0,3.0,5.0,7.0
+referrals_count,0.0,0.0,3.0,7.0

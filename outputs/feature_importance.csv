@@ -1,0 +1,100 @@
+feature,importance
+cat__contract_term_Month-to-month,0.21849717
+cat__add_on_security_No,0.117749
+cat__tech_support_std_No,0.105146974
+cat__internet_plan_Fiber optic,0.071661696
+cat__pay_method_Electronic check,0.050157245
+num__referrals_count,0.041654684
+cat__has_dependents_No,0.039731625
+num__dependents_count,0.029461643
+cat__contract_term_Two year,0.02815302
+num__stream_movies_01,0.025414692
+num__tenure_mo,0.023658607
+cat__is_married_No,0.017215677
+cat__e_bill_opt_in_No,0.013969721
+cat__multi_line_Yes,0.013780582
+num__monthly_fee,0.013143217
+num__stream_music_01,0.012183306
+num__stream_tv_01,0.010959574
+cat__multi_line_No,0.010892101
+num__avg_billed_per_month,0.010597025
+cat__internet_tech_Cable,0.009401075
+cat__add_on_protection_No,0.008918534
+cat__contract_term_One year,0.008491183
+num__services_addon_count,0.008356974
+cat__recent_offer_Unknown,0.0078576775
+cat__internet_plan_DSL,0.007753743
+num__age_years,0.0075310916
+num__long_dist_fees_total,0.007380677
+cat__age_group_36–45,0.006883446
+num__total_billed,0.006839326
+num__add_on_protection_01,0.006109799
+cat__pay_method_Mailed check,0.005645268
+cat__tenure_group_37–48,0.0053745005
+num__extra_data_fees_total,0.005239336
+cat__pay_method_Bank transfer (automatic),0.005002336
+cat__recent_offer_Offer B,0.0049206805
+num__refunds_total,0.004882911
+num__unlimited_data_opt_01,0.0048523396
+cat__recent_offer_Offer E,0.004834613
+num__avg_long_dist_fee,0.004125033
+cat__gender_Female,0.00370917
+num__avg_gb_download,0.0035645652
+cat__tenure_group_49–60,0.00356284
+cat__add_on_backup_No,0.0018472404
+cat__age_group_46–55,0.0011817346
+cat__recent_offer_Offer C,0.00087266293
+cat__pay_method_Credit card (automatic),0.00047395856
+cat__tenure_group_7–12,0.00035981185
+num__tech_support_std_01,0.0
+num__add_on_security_01,0.0
+num__premium_support_01,0.0
+num__early_lifecycle_flag,0.0
+cat__multi_line_No phone service,0.0
+cat__has_dependents_Yes,0.0
+cat__home_phone_No,0.0
+cat__home_phone_Yes,0.0
+num__data_fee_friction_flag,0.0
+num__refund_flag,0.0
+num__referral_flag,0.0
+num__high_usage_flag,0.0
+num__add_on_backup_01,0.0
+cat__stream_tv_No,0.0
+cat__stream_tv_No internet service,0.0
+cat__tech_support_std_No internet service,0.0
+cat__add_on_protection_Yes,0.0
+cat__add_on_protection_No internet service,0.0
+cat__tech_support_std_Yes,0.0
+cat__add_on_security_Yes,0.0
+cat__gender_Male,0.0
+cat__e_bill_opt_in_Yes,0.0
+cat__stream_movies_No,0.0
+cat__stream_tv_Yes,0.0
+cat__stream_movies_Yes,0.0
+cat__stream_movies_No internet service,0.0
+cat__add_on_security_No internet service,0.0
+cat__internet_plan_No,0.0
+cat__add_on_backup_Yes,0.0
+cat__add_on_backup_No internet service,0.0
+cat__internet_tech_DSL,0.0
+cat__referred_friend_No,0.0
+cat__recent_offer_Offer D,0.0
+cat__referred_friend_Yes,0.0
+cat__recent_offer_Offer A,0.0
+cat__is_married_Yes,0.0
+cat__stream_music_No,0.0
+cat__premium_support_Yes,0.0
+cat__premium_support_No,0.0
+cat__internet_tech_Unknown,0.0
+cat__internet_tech_Fiber Optic,0.0
+cat__tenure_group_0–6,0.0
+cat__stream_music_Yes,0.0
+cat__unlimited_data_opt_No,0.0
+cat__tenure_group_13–24,0.0
+cat__tenure_group_25–36,0.0
+cat__unlimited_data_opt_Yes,0.0
+cat__tenure_group_61–72,0.0
+cat__age_group_26–35,0.0
+cat__age_group_0–25,0.0
+cat__age_group_56–65,0.0
+cat__age_group_66+,0.0
